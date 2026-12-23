@@ -1,0 +1,7 @@
+{
+  "name": "create-unit-tests",
+  "description": "Creates unit tests for the code you changed, in any project. Detects the test framework and conventions, proposes the cases for approval, and runs only the affected tests.",
+  "author": {
+    "name": "Taylor Gonzalez"
+  }
+}

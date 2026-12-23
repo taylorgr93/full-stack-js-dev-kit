@@ -19,6 +19,11 @@
       "name": "git-workflow",
       "description": "Conventional Commits, branch naming, PR templates, release/publish workflow, and changelog generation.",
       "source": "./plugins/git-workflow"
+    },
+    {
+      "name": "create-unit-tests",
+      "description": "Creates unit tests for the code you changed, in any project. Detects the test framework and conventions, proposes the cases for approval, and runs only the affected tests.",
+      "source": "./plugins/create-unit-tests"
     }
   ]
 }
